@@ -1,0 +1,12 @@
+This is sample text file.
+In this file contain about file-handling:-
+File handling in Python is the process of creating, opening, reading, writing, and managing files stored on a computer.
+It allows programs to store data permanently instead of losing it when the program ends.
+Using file handling, we can read data from files and write results into files.
+Python provides built-in functions like open() to work with files easily.
+Files can be opened in different modes such as read, write, append, and create.
+The with statement is commonly used to handle files safely.
+It automatically closes the file after use.
+File handling is useful for data storage, logging, and report generation.
+It also helps in handling large amounts of data efficiently.
+Overall, file handling is an important concept for real-world Python applications.
